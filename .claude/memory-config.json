@@ -1,0 +1,5 @@
+{
+  "vault": "go-rag",
+  "base": "http://127.0.0.1:8125/mcp",
+  "tokenEnv": "MUNINN_GORAG_MCP_TOKEN"
+}
